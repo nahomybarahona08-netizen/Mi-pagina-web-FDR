@@ -1,0 +1,116 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #024a91;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.logo-esquina {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 150px;
+    height: auto;
+    z-index: 1000;
+    object-fit: contain;
+}
+
+/* 🔹 Navbar dividido en izquierda y derecha */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    gap: 10px;
+}
+
+nav button {
+    background-color: white;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+nav button:hover {
+    background-color: #000000;
+    color: white;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.seccion {
+    display: none;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.seccion h2 {
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.seccion.activa {
+    display: block;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.imagenes {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.imagenes img {
+    width: 45%;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #024a91;
+    color: white;
+    margin-top: 40px;
+}
+
+@media screen and (max-width: 768px) {
+    .imagenes img {
+        width: 100%;
+    }
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
